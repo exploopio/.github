@@ -7,7 +7,10 @@ English &nbsp;&nbsp; [Tiếng Việt](https://github.com/exploopio/.github/blob/
 
 Exploop is the managed service built on [OpenCTEM](https://github.com/openctemio), the open-source platform for continuous threat exposure management. At its core is the same open-source code that you can read and run yourself.
 
-<img alt="The dashboard with sample data: key figures, the state of each CTEM stage, and what to fix next" src="assets/console-en.png" width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/console-en-phone.png">
+  <img alt="The dashboard with sample data: key figures, the state of each CTEM stage, and what to fix next" src="assets/console-en.png" width="100%">
+</picture>
 
 ## What it does
 
