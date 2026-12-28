@@ -1,32 +1,28 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-horizontal-dark.svg">
-    <img alt="Exploop" src="assets/lockup-horizontal-light.svg" width="360">
-  </picture>
+  <img alt="Exploop. Find it. Prove it. Close it. The loop: scope, discover, prioritise, validate, mobilise, closed." src="assets/header.png" width="100%">
 </p>
 
-<h3 align="center">Find it. Prove it. Close it.</h3>
-
 <p align="center">
-  <a href="https://exploop.io">exploop.io</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/openctemio">Built on OpenCTEM</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://docs.openctem.io">Documentation</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/exploopio/.github/blob/main/profile/README.vi.md">Tiếng Việt</a>
 </p>
-
----
 
 **Exploop** is continuous threat exposure management as a service. It runs the CTEM loop end to end: scope what matters, discover your external and internal attack surface, prioritise by real exploitability, validate with retests and pentests, and mobilise the fix until it is verified closed.
 
 Exploop runs the same signed images as the open-source [OpenCTEM](https://github.com/openctemio) platform, operated for you, with managed scanning, single sign-on and enterprise add-ons.
 
-
 ### The loop
 
-| Scope | Discover | Prioritise | Validate | Mobilise |
-|---|---|---|---|---|
-| Assets, owners and rules of engagement | EASM, cloud, code and network inventory | KEV, EPSS, reachability, attack paths | Retests, pentest campaigns, evidence | Grouped fixes, two-way tickets, verified close |
+| Step | What it covers |
+|---|---|
+| **Scope** | Assets, owners and rules of engagement |
+| **Discover** | EASM, cloud, code and network inventory |
+| **Prioritise** | KEV, EPSS, reachability, attack paths |
+| **Validate** | Retests, pentest campaigns, evidence |
+| **Mobilise** | Grouped fixes, two-way tickets, verified close |
 
 ### Open source
 

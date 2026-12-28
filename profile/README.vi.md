@@ -1,21 +1,14 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-horizontal-dark.svg">
-    <img alt="Exploop" src="assets/lockup-horizontal-light.svg" width="360">
-  </picture>
+  <img alt="Exploop. Tìm ra. Chứng minh. Khép lại. Vòng lặp: phạm vi, phát hiện, ưu tiên, xác minh, khắc phục, đã đóng." src="assets/header.vi.png" width="100%">
 </p>
 
-<h3 align="center">Tìm ra. Chứng minh. Khép lại.</h3>
-
 <p align="center">
-  <a href="https://exploop.io">exploop.io</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/openctemio">Xây dựng trên OpenCTEM</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://docs.openctem.io">Tài liệu</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/exploopio">English</a>
 </p>
-
----
 
 **Exploop** là dịch vụ quản lý mức độ phơi nhiễm mối đe doạ liên tục. Exploop chạy trọn vòng lặp CTEM: xác định phạm vi quan trọng, phát hiện bề mặt tấn công bên ngoài và bên trong, xếp ưu tiên theo khả năng khai thác thực tế, xác minh bằng kiểm thử lại và pentest, rồi theo dõi việc khắc phục cho tới khi được xác nhận đã đóng.
 
@@ -23,9 +16,13 @@ Exploop dùng chính các image đã ký của nền tảng mã nguồn mở [Op
 
 ### Vòng lặp
 
-| Phạm vi | Phát hiện | Ưu tiên | Xác minh | Khắc phục |
-|---|---|---|---|---|
-| Tài sản, chủ sở hữu, quy tắc kiểm thử | EASM, cloud, mã nguồn, mạng nội bộ | KEV, EPSS, khả năng tiếp cận, đường tấn công | Kiểm thử lại, chiến dịch pentest, bằng chứng | Gom bản sửa, ticket hai chiều, đóng khi đã xác minh |
+| Bước | Nội dung |
+|---|---|
+| **Phạm vi** | Tài sản, chủ sở hữu, quy tắc kiểm thử |
+| **Phát hiện** | EASM, cloud, mã nguồn, mạng nội bộ |
+| **Ưu tiên** | KEV, EPSS, khả năng tiếp cận, đường tấn công |
+| **Xác minh** | Kiểm thử lại, chiến dịch pentest, bằng chứng |
+| **Khắc phục** | Gom bản sửa, ticket hai chiều, đóng khi đã xác minh |
 
 ### Mã nguồn mở
 
