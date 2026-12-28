@@ -7,7 +7,10 @@
 
 Exploop là dịch vụ vận hành sẵn, xây trên [OpenCTEM](https://github.com/openctemio), nền tảng mã nguồn mở để quản lý mức độ phơi nhiễm liên tục. Phần lõi chính là mã nguồn mở mà bạn có thể đọc và tự chạy.
 
-<img alt="Bảng điều khiển với dữ liệu mẫu: số liệu chính, tình trạng từng giai đoạn CTEM và việc cần khắc phục tiếp" src="assets/console-vi.png" width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/console-vi-phone.png">
+  <img alt="Bảng điều khiển với dữ liệu mẫu: số liệu chính, tình trạng từng giai đoạn CTEM và việc cần khắc phục tiếp" src="assets/console-vi.png" width="100%">
+</picture>
 
 ## Exploop làm gì
 
