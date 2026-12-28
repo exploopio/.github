@@ -1,33 +1,28 @@
-<p align="center">
-  <img alt="Exploop. Find it. Prove it. Close it. The loop: scope, discover, prioritise, validate, mobilise, closed." src="assets/header.png" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-en-narrow.svg">
+  <img alt="Exploop. Find it. Prove it. Close it. Continuous threat exposure management, built on OpenCTEM and run for you." src="assets/hero-en.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/openctemio">Built on OpenCTEM</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://docs.openctem.io">Documentation</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/exploopio/.github/blob/main/profile/README.vi.md">Tiếng Việt</a>
-</p>
+English &nbsp;&nbsp; [Tiếng Việt](https://github.com/exploopio/.github/blob/main/profile/README.vi.md)
 
-**Exploop** is continuous threat exposure management as a service. It runs the CTEM loop end to end: scope what matters, discover your external and internal attack surface, prioritise by real exploitability, validate with retests and pentests, and mobilise the fix until it is verified closed.
+Exploop is the managed service built on [OpenCTEM](https://github.com/openctemio), the open-source platform for continuous threat exposure management. At its core is the same open-source code that you can read and run yourself.
 
-Exploop runs the same signed images as the open-source [OpenCTEM](https://github.com/openctemio) platform, operated for you, with managed scanning, single sign-on and enterprise add-ons.
+<img alt="The dashboard with sample data: key figures, the state of each CTEM stage, and what to fix next" src="assets/console-en.png" width="100%">
 
-### The loop
+## What it does
 
-| Step | What it covers |
+**Find it.** Keeps track of what you own and what the internet can reach, and scans only what you allow.
+
+**Prove it.** Ranks each finding by known exploitation, reach and the value of the asset, and shows the evidence.
+
+**Close it.** Gives each fix an owner and a due date, then checks again before the finding is closed.
+
+## Where to look
+
+| You want to | Start here |
 |---|---|
-| **Scope** | Assets, owners and rules of engagement |
-| **Discover** | EASM, cloud, code and network inventory |
-| **Prioritise** | KEV, EPSS, reachability, attack paths |
-| **Validate** | Retests, pentest campaigns, evidence |
-| **Mobilise** | Grouped fixes, two-way tickets, verified close |
+| See the product | [openctem.io/product](https://openctem.io/product) |
+| Run it yourself | [openctemio/openctem](https://github.com/openctemio/openctem) |
+| Read the documentation | [docs.openctem.io](https://docs.openctem.io) |
 
-### Open source
-
-The platform is open source and self-hostable. Start at [openctemio/openctem](https://github.com/openctemio/openctem); docs at [docs.openctem.io](https://docs.openctem.io).
-
-### Security
-
-Report a vulnerability through the [OpenCTEM security policy](https://github.com/openctemio/openctem/security/policy). Please do not open public issues for security reports.
+Found a security problem? Follow the [security policy](https://github.com/exploopio/.github/blob/main/SECURITY.md). Please do not open a public issue for it.
