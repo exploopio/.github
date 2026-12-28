@@ -1,33 +1,28 @@
-<p align="center">
-  <img alt="Exploop. Tìm ra. Chứng minh. Khép lại. Vòng lặp: phạm vi, phát hiện, ưu tiên, xác minh, khắc phục, đã đóng." src="assets/header.vi.png" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-vi-narrow.svg">
+  <img alt="Exploop. Tìm ra. Chứng minh. Khép lại. Quản lý mức độ phơi nhiễm liên tục, xây trên OpenCTEM, vận hành cho bạn." src="assets/hero-vi.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/openctemio">Xây dựng trên OpenCTEM</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://docs.openctem.io">Tài liệu</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/exploopio">English</a>
-</p>
+[English](https://github.com/exploopio) &nbsp;&nbsp; Tiếng Việt
 
-**Exploop** là dịch vụ quản lý mức độ phơi nhiễm mối đe doạ liên tục. Exploop chạy trọn vòng lặp CTEM: xác định phạm vi quan trọng, phát hiện bề mặt tấn công bên ngoài và bên trong, xếp ưu tiên theo khả năng khai thác thực tế, xác minh bằng kiểm thử lại và pentest, rồi theo dõi việc khắc phục cho tới khi được xác nhận đã đóng.
+Exploop là dịch vụ vận hành sẵn, xây trên [OpenCTEM](https://github.com/openctemio), nền tảng mã nguồn mở để quản lý mức độ phơi nhiễm liên tục. Phần lõi chính là mã nguồn mở mà bạn có thể đọc và tự chạy.
 
-Exploop dùng chính các image đã ký của nền tảng mã nguồn mở [OpenCTEM](https://github.com/openctemio), được vận hành sẵn cho bạn, kèm scan được quản lý, đăng nhập một lần (SSO) và các add-on cho doanh nghiệp.
+<img alt="Bảng điều khiển với dữ liệu mẫu: số liệu chính, tình trạng từng giai đoạn CTEM và việc cần khắc phục tiếp" src="assets/console-vi.png" width="100%">
 
-### Vòng lặp
+## Exploop làm gì
 
-| Bước | Nội dung |
+**Tìm ra.** Theo dõi những gì bạn có và những gì từ Internet tới được, chỉ quét phần bạn cho phép.
+
+**Chứng minh.** Xếp ưu tiên theo việc đã bị khai thác thực tế, khả năng tiếp cận và giá trị tài sản, kèm bằng chứng.
+
+**Khép lại.** Giao mỗi việc cho một người với hạn rõ ràng, rồi kiểm tra lại trước khi đóng.
+
+## Bắt đầu từ đâu
+
+| Bạn muốn | Xem tại |
 |---|---|
-| **Phạm vi** | Tài sản, chủ sở hữu, quy tắc kiểm thử |
-| **Phát hiện** | EASM, cloud, mã nguồn, mạng nội bộ |
-| **Ưu tiên** | KEV, EPSS, khả năng tiếp cận, đường tấn công |
-| **Xác minh** | Kiểm thử lại, chiến dịch pentest, bằng chứng |
-| **Khắc phục** | Gom bản sửa, ticket hai chiều, đóng khi đã xác minh |
+| Xem sản phẩm | [openctem.io/vi/product](https://openctem.io/vi/product) |
+| Tự cài đặt | [openctemio/openctem](https://github.com/openctemio/openctem) |
+| Đọc tài liệu | [docs.openctem.io](https://docs.openctem.io) |
 
-### Mã nguồn mở
-
-Nền tảng là mã nguồn mở và tự cài được. Bắt đầu tại [openctemio/openctem](https://github.com/openctemio/openctem); tài liệu tại [docs.openctem.io](https://docs.openctem.io).
-
-### Bảo mật
-
-Báo lỗ hổng theo [chính sách bảo mật của OpenCTEM](https://github.com/openctemio/openctem/security/policy). Vui lòng không mở issue công khai cho báo cáo bảo mật.
+Bạn tìm thấy lỗi bảo mật? Hãy làm theo [chính sách bảo mật](https://github.com/exploopio/.github/blob/main/SECURITY.md). Vui lòng không mở issue công khai.
